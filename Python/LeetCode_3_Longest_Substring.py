@@ -9,7 +9,6 @@ for i in range(len(s)):
             freq[s[i]] = te
     else:
         freq[s[i]] = i
-print(freq)
 longest = 0
 for i in freq.values():        
     if i>longest:
